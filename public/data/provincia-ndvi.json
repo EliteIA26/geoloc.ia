@@ -1,5 +1,43 @@
 {
-  "fecha": "2026-10-16",
-  "deptos": {},
-  "deptosNdwi": {}
+  "fecha": "2026-11-01",
+  "deptos": {
+    "Arauco": 0.155,
+    "Chilecito": 0.229,
+    "Famatina": 0.182,
+    "Castro Barros": 0.234,
+    "Capital": 0.383,
+    "Sanagasta": 0.286,
+    "San Blas de Los Sauces": 0.223,
+    "Chamical": 0.371,
+    "General Ortiz de Ocampo": 0.591,
+    "General Belgrano": 0.479,
+    "General Felipe Varela": 0.165,
+    "Rosario Vera Peñaloza": 0.397,
+    "Ángel Vicente Peñaloza": 0.349,
+    "General San Martín": 0.533,
+    "General Juan Facundo Quiroga": 0.381,
+    "Independencia": 0.266,
+    "Vinchina": 0.087,
+    "General Lamadrid": 0.1
+  },
+  "deptosNdwi": {
+    "Arauco": 0.005,
+    "Chilecito": -0.016,
+    "Famatina": -0.026,
+    "Castro Barros": -0.032,
+    "Capital": 0.068,
+    "Sanagasta": -0.039,
+    "San Blas de Los Sauces": -0.011,
+    "Chamical": 0.081,
+    "General Ortiz de Ocampo": 0.314,
+    "General Belgrano": 0.168,
+    "General Felipe Varela": -0.048,
+    "Rosario Vera Peñaloza": 0.122,
+    "Ángel Vicente Peñaloza": 0.03,
+    "General San Martín": 0.247,
+    "General Juan Facundo Quiroga": 0.066,
+    "Independencia": -0.051,
+    "Vinchina": 0.117,
+    "General Lamadrid": 0.009
+  }
 }
