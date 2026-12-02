@@ -1,13 +1,13 @@
 {
-  "ndmiAimogasta": -0.116,
+  "ndmiAimogasta": -0.129,
   "ndviTrend": {
-    "actual": 0.112,
-    "anterior": 0.106,
-    "fechaAnterior": "2026-10-26"
+    "actual": 0.098,
+    "anterior": 0.107,
+    "fechaAnterior": "2026-10-31"
   },
   "nieve": {
-    "cobertura": 18.8,
-    "fecha": "2026-11-27",
+    "cobertura": 3.3,
+    "fecha": "2026-11-30",
     "region": "Sierra de Famatina"
   }
 }
