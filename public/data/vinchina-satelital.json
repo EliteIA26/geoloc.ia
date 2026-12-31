@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-30",
   "alcance": "Intersección del departamento Vinchina con la ventana monitoreada del Valle del Bermejo. No representa todo el departamento.",
   "bbox": [
     -68.4,
@@ -7,11 +7,11 @@
     -68.05,
     -28.6
   ],
-  "sceneId": "S2C_MSIL2A_20261225T142751_R053_T19JEJ_20261225T174958",
-  "coberturaValidaPct": 99.9,
-  "sceneUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261225T142751_R053_T19JEJ_20261225T174958",
-  "haActivaMin": 2813,
-  "haActivaMax": 3806,
-  "ndviMedio": 0.42,
-  "ndmiMedio": 0.083
+  "sceneId": "S2B_MSIL2A_20261230T142719_R053_T19JEJ_20261230T164755",
+  "coberturaValidaPct": 92.6,
+  "sceneUrl": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261230T142719_R053_T19JEJ_20261230T164755",
+  "haActivaMin": 2451,
+  "haActivaMax": 3316,
+  "ndviMedio": 0.405,
+  "ndmiMedio": 0.09
 }
